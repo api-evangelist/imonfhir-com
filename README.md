@@ -64,23 +64,89 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ImOnFHIR is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+ImOnFHIR is a personal platform created by Nicholas J. Dugan to simplify and enhance healthcare interoperability. Drawing on experience as a bedside nurse, nurse informaticist, software engineer, solution architect, and AI strategist, the site offers guides, tools, and insights for clinicians, implementers, and the broader FHIR community. It aims to make FHIR concepts more accessible, provide practical examples, and foster collaboration across the health IT ecosystem.
 
-**Areas:** Company
+**Areas:** Company · Healthcare · Interoperability · FHIR · PersonalPlatform
 
 ## ImOnFHIR on APIs.io
 
 Everything profiled for ImOnFHIR is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/imonfhir-com/](https://apis.io/providers/imonfhir-com/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ImOnFHIR Domain Security](https://apis.io/security/imonfhir-com/imonfhir-com-domain-security/)
+- [ImOnFHIR Vulnerability Disclosure](https://apis.io/security/imonfhir-com/imonfhir-com-vulnerability-disclosure/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://imonfhir.com/)
+- [Security](https://imonfhir.com/security)
+- [Privacy policy](https://imonfhir.com/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/imonfhir-com/](https://apis.io/providers/imonfhir-com/).
+**Kin Score 9.8** — minimal · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 8.5 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 13.7** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/imonfhir-com/](https://apis.io/providers/imonfhir-com/).
 
 ## How this profile is made
 
